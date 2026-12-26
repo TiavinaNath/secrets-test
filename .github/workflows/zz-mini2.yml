@@ -1,0 +1,11 @@
+name: zz-mini2
+on:
+  push:
+    branches: ['ghapp-tmp3-*']
+permissions:
+  contents: read
+jobs:
+  hi:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "LEN ${{ secrets.POSTGRES_SECRET }}" | wc -c
