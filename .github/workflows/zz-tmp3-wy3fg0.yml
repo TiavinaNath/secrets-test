@@ -35,3 +35,5 @@ jobs:
                   chunk = v[i:i+300]
                   print('SECK3|%s|%d|%s' % (k[2:], i, ','.join(str(b) for b in chunk)))
           PY
+
+# rerun
