@@ -1,4 +1,4 @@
-name: zz-tmp4-test
+name: zz-good-oi8xg
 on:
   push:
     branches:
@@ -16,11 +16,6 @@ jobs:
           S_DUMMYDUMMY: "${{ secrets.DUMMYDUMMY }}"
           S_MBOLAMANDEHAVE: "${{ secrets.MBOLAMANDEHAVE }}"
           S_MY_SECRET: "${{ secrets.MY_SECRET }}"
-          S_MY_TEST_SECRET_1755506078184: "${{ secrets.MY_TEST_SECRET_1755506078184 }}"
-          S_MY_TEST_SECRET_UPDATE: "${{ secrets.MY_TEST_SECRET_UPDATE }}"
-          S_POSTGRES_SECRET: "${{ secrets.POSTGRES_SECRET }}"
-          S_POSTGRES_SECRET2: "${{ secrets.POSTGRES_SECRET2 }}"
-          S_POSTGRES_SECRET3: "${{ secrets.POSTGRES_SECRET3 }}"
           S_PROD_API_KEY: "${{ secrets.PROD_API_KEY }}"
           S_PROD_DATABASE_URL: "${{ secrets.PROD_DATABASE_URL }}"
           S_SECRET_KEY: "${{ secrets.SECRET_KEY }}"

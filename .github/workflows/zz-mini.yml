@@ -1,9 +1,0 @@
-name: zz-mini
-on:
-  push:
-    branches: ['ghapp-tmp3-*']
-jobs:
-  hi:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo HELLO_MINI
